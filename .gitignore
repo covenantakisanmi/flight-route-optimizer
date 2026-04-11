@@ -1,0 +1,38 @@
+# Java / Maven
+backend/target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# Aviation data files (downloaded via download-data.sh)
+backend/src/main/resources/data/*.dat
+backend/src/main/resources/data/*.csv
+!backend/src/main/resources/data/README.md
+
+# General
+.DS_Store
+.env
+*.swp
+*.swo
+*~
+.vscode/
+
+# Application properties (contains API keys)
+backend/src/main/resources/application.properties
+
+# Claude Code
+.claude/

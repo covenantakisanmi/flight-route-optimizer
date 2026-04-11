@@ -1,0 +1,233 @@
+[
+    {
+      "name": "KSEA",
+      "latitude": 47.4489889,
+      "longitude": -122.3117778,
+      "outboundCourse": 179,
+      "distanceThisLeg": "n/a",
+      "distanceRemaining": 3891,
+      "distanceFlown": 0,
+      "type": "Origin Airport"
+    },
+    {
+      "name": "PEAKK",
+      "latitude": 47.3521667,
+      "longitude": -122.3096667,
+      "outboundCourse": 61,
+      "distanceThisLeg": 11,
+      "distanceRemaining": 3880,
+      "distanceFlown": 11,
+      "type": "Reporting Point"
+    },
+    {
+      "name": "ZADON",
+      "latitude": 47.5622222,
+      "longitude": -121.7386111,
+      "outboundCourse": 91,
+      "distanceThisLeg": 49,
+      "distanceRemaining": 3831,
+      "distanceFlown": 60,
+      "type": "WAYPOINT"
+    },
+    {
+      "name": "ZELAK",
+      "latitude": 47.5597222,
+      "longitude": -121.7386111,
+      "outboundCourse": 145,
+      "distanceThisLeg": 15,
+      "distanceRemaining": 3816,
+      "distanceFlown": 75,
+      "type": "WAYPOINT"
+    },
+    {
+      "name": "ZIRAN",
+      "latitude": 47.5388889,
+      "longitude": -120.4180556,
+      "outboundCourse": 84,
+      "distanceThisLeg": 84,
+      "distanceRemaining": 3732,
+      "distanceFlown": 159,
+      "type": "WAYPOINT"
+    },
+    {
+      "name": "ZOOMR",
+      "latitude": 47.425250,
+      "longitude": -118.3093889,
+      "outboundCourse": 73,
+      "distanceThisLeg": 159,
+      "distanceRemaining": 3573,
+      "distanceFlown": 318,
+      "type": "Reporting Point"
+    },
+    {
+      "name": "FCA",
+      "latitude": 48.2141667,
+      "longitude": -114.1375,
+      "outboundCourse": 43,
+      "distanceThisLeg": 321,
+      "distanceRemaining": 3252,
+      "distanceFlown": 639,
+      "type": "VOR-DME (NAVAID)"
+    },
+    {
+      "name": "GGW",
+      "latitude": 48.2152778,
+      "longitude": -106.6255556,
+      "outboundCourse": 103,
+      "distanceThisLeg": 560,
+      "distanceRemaining": 2692,
+      "distanceFlown": 1199,
+      "type": "VOR-DME (NAVAID)"
+    },
+    {
+      "name": "KP12A",
+      "latitude": 47.0000000,
+      "longitude": -100.0000000,
+      "outboundCourse": 110,
+      "distanceThisLeg": 515,
+      "distanceRemaining": 2177,
+      "distanceFlown": 1714,
+      "type": "NRS WAYPOINT"
+    },
+    {
+      "name": "GEP",
+      "latitude": 45.1233333,
+      "longitude": -93.1233333,
+      "outboundCourse": 110,
+      "distanceThisLeg": 538,
+      "distanceRemaining": 1639,
+      "distanceFlown": 2252,
+      "type": "VOR-TAC (NAVAID)"
+    },
+    {
+      "name": "DLL",
+      "latitude": 43.5808333,
+      "longitude": -89.7636111,
+      "outboundCourse": 338,
+      "distanceThisLeg": 358,
+      "distanceRemaining": 1281,
+      "distanceFlown": 2610,
+      "type": "VOR-TAC (NAVAID)"
+    },
+    {
+      "name": "HASTE",
+      "latitude": 42.6709528,
+      "longitude": -85.1673611,
+      "outboundCourse": 98,
+      "distanceThisLeg": 206,
+      "distanceRemaining": 1075,
+      "distanceFlown": 2816,
+      "type": "Reporting Point"
+    },
+    {
+      "name": "DAFLU",
+      "latitude": 42.6422222,
+      "longitude": -85.1673611,
+      "outboundCourse": "n/a",
+      "distanceThisLeg": "n/a",
+      "distanceRemaining": "n/a",
+      "distanceFlown": "n/a",
+      "type": "UNKNOWN"
+    },
+    {
+      "name": "STENT",
+      "latitude": 41.6790472,
+      "longitude": -77.1527556,
+      "outboundCourse": 110,
+      "distanceThisLeg": 305,
+      "distanceRemaining": 770,
+      "distanceFlown": 3121,
+      "type": "Reporting Point"
+    },
+    {
+      "name": "MAGIO",
+      "latitude": 41.5278333,
+      "longitude": -76.5969444,
+      "outboundCourse": 360,
+      "distanceThisLeg": 49,
+      "distanceRemaining": 721,
+      "distanceFlown": 3170,
+      "type": "Reporting Point"
+    },
+    {
+      "name": "J70",
+      "latitude": 41.5278333,
+      "longitude": -76.5969444,
+      "outboundCourse": "n/a",
+      "distanceThisLeg": "n/a",
+      "distanceRemaining": "n/a",
+      "distanceFlown": "n/a",
+      "type": "Reporting Point"
+    },
+    {
+      "name": "KP12A",
+      "latitude": 41.5278333,
+      "longitude": -76.5969444,
+      "outboundCourse": 360,
+      "distanceThisLeg": 49,
+      "distanceRemaining": 673,
+      "distanceFlown": 3219,
+      "type": "Reporting Point"
+    },
+    {
+      "name": "MAGIO",
+      "latitude": 41.5278333,
+      "longitude": -76.5969444,
+      "outboundCourse": 360,
+      "distanceThisLeg": 49,
+      "distanceRemaining": 624,
+      "distanceFlown": 3268,
+      "type": "Reporting Point"
+    },
+    {
+      "name": "STW",
+      "latitude": 40.9958333,
+      "longitude": -74.8609728,
+      "outboundCourse": 98,
+      "distanceThisLeg": 175,
+      "distanceRemaining": 449,
+      "distanceFlown": 3443,
+      "type": "VOR-DME (NAVAID)"
+    },
+    {
+      "name": "HARTY",
+      "latitude": 41.0719444,
+      "longitude": -75.0898889,
+      "outboundCourse": 114,
+      "distanceThisLeg": 22,
+      "distanceRemaining": 427,
+      "distanceFlown": 3465,
+      "type": "VOR-DME (NAVAID)"
+    },
+    {
+      "name": "LENDY",
+      "latitude": 40.9148333,
+      "longitude": -74.1352500,
+      "outboundCourse": 123,
+      "distanceThisLeg": 62,
+      "distanceRemaining": 365,
+      "distanceFlown": 3527,
+      "type": "Reporting Point"
+    },
+    {
+      "name": "LGA",
+      "latitude": 40.7837222,
+      "longitude": -73.8686111,
+      "outboundCourse": 155,
+      "distanceThisLeg": 27,
+      "distanceRemaining": 338,
+      "distanceFlown": 3554,
+      "type": "VOR-DME (NAVAID)"
+    },
+    {
+      "name": "KJFK",
+      "latitude": 40.6399281,
+      "longitude": -73.7786922,
+      "outboundCourse": "n/a",
+      "distanceThisLeg": 18,
+      "distanceRemaining": 0,
+      "distanceFlown": 3572,
+      "type": "Destination Airport"
+    }
+  ]
+  

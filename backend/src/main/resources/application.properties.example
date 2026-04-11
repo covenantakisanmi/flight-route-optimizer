@@ -1,0 +1,36 @@
+spring.application.name=flight-route-optimizer
+server.port=8080
+
+# FlightAware API — get your key at https://flightaware.com/aeroapi/
+flightaware.api.key=${FLIGHTAWARE_API_KEY:your-api-key-here}
+
+# WeatherAPI (legacy fallback) — get your key at https://www.weatherapi.com/
+weather.api.key=${WEATHER_API_KEY:your-api-key-here}
+
+# --- Optimizer Configuration ---
+# GA settings
+optimizer.ga-population-size=200
+optimizer.ga-generations=20
+optimizer.ga-tournament-size=5
+optimizer.ga-elitism-fraction=0.10
+optimizer.ga-mutation-rate=0.05
+optimizer.ga-crossover-rate=0.7
+
+# A* search
+optimizer.min-hop-nm=10.0
+optimizer.max-hop-nm=170.0
+
+# Corridor
+optimizer.corridor-padding-nm=1.0
+
+# Cruise defaults
+optimizer.cruise-speed-kmh=500.0
+optimizer.default-altitude-ft=35000
+
+# Weather
+optimizer.upper-air-enabled=true
+optimizer.weather-cache-ttl-minutes=30
+
+# NSGA-II
+optimizer.nsga-population-size=100
+optimizer.nsga-generations=50

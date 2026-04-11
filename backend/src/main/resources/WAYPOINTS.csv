@@ -1,0 +1,2 @@
+id,fix_id,country,state,latitude,longitude,elevation,type_code,type
+1,SAMPLE,US,TX,32.897,97.037,0,FIX,Waypoint

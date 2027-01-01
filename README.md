@@ -36,7 +36,7 @@ The idea is pretty simple: you pick a departure airport, destination, and airlin
 
 ```bash
 # Clone it
-git clone https://github.com/YOUR_USERNAME/flight-route-optimizer.git
+git clone https://github.com/covenantakisanmi/flight-route-optimizer.git
 cd flight-route-optimizer
 
 # Download the navigation data files (~15MB)

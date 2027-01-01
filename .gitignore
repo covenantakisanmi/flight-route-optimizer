@@ -32,7 +32,7 @@ backend/src/main/resources/data/*.csv
 .vscode/
 
 # Application properties (contains API keys)
-backend/src/main/resources/application.properties
+application.properties
 
 # Claude Code
 .claude/
